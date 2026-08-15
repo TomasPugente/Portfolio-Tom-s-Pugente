@@ -3,16 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
     <title>SportConnect</title>
 </head>
 <body>
-    <video width="640" height="360" controls>
-        <source src="videos/SportConnect-cliente.mp4" type="video/mp4">
-        Tu navegador no soporta la etiqueta del video
-    </video>
-    <video width="640" height="360" controls>
-        <source src="/videos/SportConnect-dueño.mp4" type="video/mp4">
-        Tu navegador no soporta la etiqueta del video
-    </video>
+<div class="cv-wrapper">
+
+    <header class="cv-header">
+        <h1>SportConnect - Reserva tu cancha</h1>
+    </header>
+    <main>
+        <section class="project-section">
+            <h2>Sobre el proyecto</h2>
+
+            <p>
+                <strong>SportConnect</strong> es una aplicación web Full Stack desarrollada para
+                digitalizar la gestión de complejos deportivos y facilitar la reserva de canchas
+                online.
+            </p>
+
+            <p>
+                La plataforma permite conectar a usuarios que buscan reservar una cancha con
+                propietarios de complejos deportivos que administran sus instalaciones,
+                horarios y reservas desde el sistema.
+            </p>
+
+            <p>
+                El proyecto fue desarrollado por un equipo de 5 integrantes utilizando
+                <strong>MongoDB, Express.js, React.js y Node.js</strong>, bajo una arquitectura
+                en capas y siguiendo una metodología de trabajo basada en <strong>Scrum</strong>.
+            </p>
+        </section>
+            
+        <section class="project-section">
+            <h2>Funcionalidades principales</h2>
+
+            <h3>Para usuarios</h3>
+            <ul>
+                <li>Registro e inicio de sesión mediante autenticación JWT.</li>
+                <li>Búsqueda y consulta de complejos deportivos.</li>
+                <li>Visualización de canchas, precios, servicios y horarios disponibles.</li>
+                <li>Consulta de disponibilidad según fecha y horario.</li>
+                <li>Reserva de canchas.</li>
+                <li>Pago de señas mediante Mercado Pago.</li>
+                <li>Consulta y gestión de reservas realizadas.</li>
+            </ul>
+
+            <h3>Para propietarios</h3>
+            <ul>
+                <li>Gestión de complejos y canchas.</li>
+                <li>Configuración de horarios y disponibilidad.</li>
+                <li>Administración de reservas.</li>
+                <li>Consulta del estado de las reservas.</li>
+                <li>Vinculación de la cuenta de Mercado Pago.</li>
+                <li>Gestión de pagos asociados a las reservas.</li>
+            </ul>
+        </section>
+    
+    
+    
+    
+        <section class="project-section">
+            <h2>Demostración</h2>
+
+            <div class="project__wrap">
+
+                <div class="project__video">
+                    <h3>Flujo de reserva — Usuario</h3>
+
+                    <video controls>
+                        <source src="videos/SportConnect-cliente.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+                </div>
+
+                <div class="project__video">
+                    <h3>Gestión del complejo — Propietario</h3>
+
+                    <video controls>
+                        <source src="videos/SportConnect-dueño.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="project-section">
+            <h2>Integración con Mercado Pago</h2>
+
+            <p>
+                Uno de los principales desafíos técnicos del proyecto fue la integración
+                con Mercado Pago para permitir que los propietarios puedan vincular sus
+                cuentas y recibir pagos correspondientes a las señas de las reservas.
+            </p>
+
+            <p>
+                La integración utiliza <strong>OAuth 2.0</strong> para autorizar la
+                vinculación de las cuentas de los propietarios con SportConnect,
+                evitando que la aplicación tenga acceso a las credenciales de acceso
+                de los usuarios.
+            </p>
+
+            <p>
+                El backend se encarga del flujo de autorización, intercambio de
+                credenciales y gestión de los datos necesarios para realizar las
+                operaciones de pago.
+            </p>
+
+            <p>
+                Además, se utilizan <strong>webhooks</strong> para recibir
+                notificaciones sobre cambios en el estado de los pagos y actualizar
+                el estado correspondiente dentro de SportConnect.
+            </p>
+        </section>
+    
+        <section class="project-section">
+            <h2>Mi contribución</h2>
+
+            <p>
+                Dentro del equipo participé principalmente en el desarrollo del backend.
+                Participé en el diseño de las entidades <strong>Usuario, Reserva y Cancha</strong>,
+                implementé los DAOs y endpoints REST asociados y trabajé en la lógica
+                necesaria para la gestión de reservas y disponibilidad.
+            </p>
+
+            <p>
+                También desarrollé la integración con <strong>Mercado Pago mediante OAuth 2.0</strong>,
+                incluyendo la vinculación de cuentas de propietarios, gestión de credenciales,
+                procesamiento de pagos y señas y manejo de estados y errores.
+            </p>
+        </section>
+</main>
+</div>
 </body>
 </html>

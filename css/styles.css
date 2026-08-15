@@ -367,6 +367,20 @@ details ul {
     font-weight: 500;
 }
 
+.project__wrap {
+    display:flexbox;
+}
+
+video {
+    height: auto;
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+video:fullscreen{
+    border-radius:0;
+}
 @media (max-width: 600px) {
     .cv-wrapper {
         padding: 36px 28px;
